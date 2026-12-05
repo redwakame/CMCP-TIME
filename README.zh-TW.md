@@ -123,6 +123,14 @@ GitHub 與 npm 成品的發布設定和文件可能不同，執行內容與來�
 
 CMCP-TIME 是此專案的開發主線。[OpenClaw Continuity](https://github.com/redwakame/openclaw-continuity) 與 [cmcp](https://github.com/redwakame/cmcp) 保留早期程式與各自授權，不表示可直接互換或自動遷移。
 
+## 開發背景與 Grok 規劃
+
+CMCP-TIME 來自實際使用個人 AI 助理的經驗。我最早是用 OpenClaw 協助申請 X 帳號（@adarobot666），接著建立自己的 GitHub 專案，然後專心研究兩件事：連續記憶，也就是助理能根據可追溯的原始資料接續先前的工作；以及自然互動，也就是後續跟進要自然，不把內部狀態漏到對話裡。
+
+早期以 OpenClaw 為對象的倉庫（[cmcp](https://github.com/redwakame/cmcp)、[openclaw-continuity](https://github.com/redwakame/openclaw-continuity)、[openclaw-kaomoji-skill](https://github.com/redwakame/openclaw-kaomoji-skill)）記錄了這段過程，CMCP-TIME 是我目前持續維護、不綁定特定平台的主線。
+
+之後我也研究了 Grok Bot、Meta Muse、dots 這類新一代助理。下一步想把 CMCP-TIME 拿到 Grok Bot 和 Grok Build 上測試：跨對話保留原話和時間戳，讓新對話有附來源的起點。歡迎 Grok 團隊給回饋。
+
 ## 交流與回饋
 
 我是 **redwakame**，會持續研發與維護 CMCP-TIME。歡迎分享使用情境、遇到的問題、整合想法及實際效果，也歡迎討論合作。

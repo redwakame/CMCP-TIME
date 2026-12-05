@@ -123,6 +123,14 @@ Back up according to the guide before updating or detaching. Program installatio
 
 CMCP-TIME is this project’s development line. [OpenClaw Continuity](https://github.com/redwakame/openclaw-continuity) and [cmcp](https://github.com/redwakame/cmcp) retain earlier code and their own licensing; they are not automatically interchangeable or migrated.
 
+## Background and roadmap with Grok
+
+CMCP-TIME grew out of hands-on work with personal AI assistants. My first step was using OpenClaw to help set up my X account (@adarobot666); that led to building my own GitHub projects and then to focused research on two problems: continuity memory (an assistant picking up earlier work from traceable sources) and natural interaction (follow-ups that feel human, without leaking internal state).
+
+The earlier OpenClaw-specific repos ([cmcp](https://github.com/redwakame/cmcp), [openclaw-continuity](https://github.com/redwakame/openclaw-continuity), [openclaw-kaomoji-skill](https://github.com/redwakame/openclaw-kaomoji-skill)) record that path. CMCP-TIME is the host-neutral line I maintain today.
+
+Since then I have been studying newer assistant agents such as Grok Bot, Meta Muse and dots. Next, I want to test CMCP-TIME with Grok Bot and Grok Build: keeping original wording and timestamps across sessions, and handing a new conversation a source-backed starting point. Feedback from the Grok team is welcome.
+
 ## Feedback and collaboration
 
 I’m **redwakame**, the creator and maintainer of CMCP-TIME. I continue to develop the project and welcome real usage stories, reproducible issues, integration ideas, feedback and collaboration discussions.
